@@ -2,7 +2,7 @@
 
 A professional-grade machine learning framework designed for high-frequency (M15) quantitative analysis and automated execution on XAUUSD (Gold). This project demonstrates an end-to-end ML pipeline, from high-fidelity data ingestion to advanced feature engineering and ensemble model training.
 
-## 🚀 Key Technical Features
+## Key Technical Features
 
 ### 1. Advanced Feature Engineering Pipeline
 *   **Statistical Analysis**: Implementation of Hurst Exponent and Half-Life calculations for mean-reversion detection.
@@ -24,7 +24,7 @@ A professional-grade machine learning framework designed for high-frequency (M15
 *   **Incremental Retraining**: Automated pipeline for continuous model updates as new market data arrives.
 *   **Performance Monitoring**: Comprehensive backtesting suite with simulated slippage, spread variance, and realistic execution modeling.
 
-## 🛠️ Technology Stack
+## Technology Stack
 *   **Language**: Python 3.10+
 *   **Data Science**: Pandas, NumPy, Scikit-Learn
 *   **ML Engines**: LightGBM, XGBoost
