@@ -1,0 +1,19 @@
+# Ignore everything
+*
+
+# But do not ignore these files
+!features_v2.py
+!model_v2.py
+!data_ingestion.py
+!run_pipeline.py
+!requirements.txt
+!README.md
+!.gitignore
+
+# Ignore specific folders
+__pycache__/
+data/
+models/
+results/
+venv/
+.gemini/
