@@ -1,6 +1,6 @@
-# Sentinel AI: Advanced Quantitative Trading Framework (XAUUSD)
+# Advanced Quantitative ML Framework (XAU)
 
-A professional-grade machine learning framework designed for high-frequency (M15) quantitative analysis and automated execution on XAUUSD (Gold). This project demonstrates an end-to-end ML pipeline, from high-fidelity data ingestion to advanced feature engineering and ensemble model training.
+A professional-grade machine learning framework designed for (M15) quantitative analysis and automated execution on (XAU). This project demonstrates an end-to-end ML pipeline, from high-fidelity data ingestion to advanced feature engineering and ensemble model training.
 
 ## Key Technical Features
 
